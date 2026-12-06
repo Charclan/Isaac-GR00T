@@ -1,0 +1,75 @@
+{
+  "checkpoint": "/home/jacobsrya/.cache/gr00t-local/team-rtx2080/dit_4_layers_10k",
+  "dataset": "demo_data/droid_sample",
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "steps_requested": 200,
+  "execution_horizon": 16,
+  "denoising_steps": 4,
+  "results": [
+    {
+      "trajectory": 1,
+      "refresh_interval": 2,
+      "seed": 1235,
+      "policy_calls": 13,
+      "vlm_calls": 7,
+      "vlm_refresh_call_indices": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13
+      ],
+      "action_mse": 0.0023001106598977126,
+      "action_mae": 0.025222930406684208,
+      "mean_policy_latency_ms": 20790.627187692317,
+      "median_policy_latency_ms": 37249.9329000002,
+      "per_call_latency_ms": [
+        38385.791040000186,
+        127.2595820009883,
+        39628.34443700012,
+        143.43744600046193,
+        37249.9329000002,
+        132.47227799911343,
+        38629.259199000444,
+        126.15918399933435,
+        39487.16929599868,
+        124.61129799885384,
+        37685.96187200092,
+        125.65261000054306,
+        38432.102298000245
+      ]
+    },
+    {
+      "trajectory": 1,
+      "refresh_interval": 8,
+      "seed": 1235,
+      "policy_calls": 13,
+      "vlm_calls": 2,
+      "vlm_refresh_call_indices": [
+        1,
+        9
+      ],
+      "action_mse": 0.009746107947729583,
+      "action_mae": 0.047672087628065234,
+      "mean_policy_latency_ms": 5973.876777846202,
+      "median_policy_latency_ms": 126.5167069996096,
+      "per_call_latency_ms": [
+        37479.64481100098,
+        142.25212200108217,
+        145.74231799997506,
+        122.2897469997406,
+        120.26314899958379,
+        129.08433799930208,
+        158.54809899974498,
+        123.75564200010558,
+        38739.64043900014,
+        124.85411200032104,
+        123.58041500010586,
+        126.5167069996096,
+        124.22621299992898
+      ]
+    }
+  ]
+}
