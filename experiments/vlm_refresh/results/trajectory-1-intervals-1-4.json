@@ -1,0 +1,83 @@
+{
+  "checkpoint": "/home/jacobsrya/.cache/gr00t-local/team-rtx2080/dit_4_layers_10k",
+  "dataset": "demo_data/droid_sample",
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "steps_requested": 200,
+  "execution_horizon": 16,
+  "denoising_steps": 4,
+  "results": [
+    {
+      "trajectory": 1,
+      "refresh_interval": 1,
+      "seed": 1235,
+      "policy_calls": 13,
+      "vlm_calls": 13,
+      "vlm_refresh_call_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "action_mse": 0.0003763372443605801,
+      "action_mae": 0.011764933036765261,
+      "mean_policy_latency_ms": 38749.469301922894,
+      "median_policy_latency_ms": 38713.41126900006,
+      "per_call_latency_ms": [
+        38583.6818709995,
+        38200.18264900136,
+        39999.21043100039,
+        39409.1352939995,
+        38722.98068999953,
+        38234.030527999494,
+        38713.41126900006,
+        39270.14172099916,
+        38133.4138129987,
+        39349.465116998545,
+        37381.532609000715,
+        37968.68006799923,
+        39777.23486500145
+      ]
+    },
+    {
+      "trajectory": 1,
+      "refresh_interval": 4,
+      "seed": 1235,
+      "policy_calls": 13,
+      "vlm_calls": 4,
+      "vlm_refresh_call_indices": [
+        1,
+        5,
+        9,
+        13
+      ],
+      "action_mse": 0.008555214744921802,
+      "action_mae": 0.04297248766591271,
+      "mean_policy_latency_ms": 11762.865813076833,
+      "median_policy_latency_ms": 137.31899400045222,
+      "per_call_latency_ms": [
+        37574.89719099976,
+        149.51861899862706,
+        127.92594799975632,
+        120.90600000010454,
+        38029.077434999635,
+        137.31899400045222,
+        129.21254799948656,
+        126.50546599979862,
+        37588.774326999555,
+        141.7523660002189,
+        121.61475700122537,
+        121.7284579997795,
+        38548.02346100041
+      ]
+    }
+  ]
+}
